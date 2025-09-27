@@ -1,0 +1,133 @@
+*{
+    margin-top: 0;
+    padding: 0;
+}
+
+body{
+    line-height: 1.4;
+    color: black;
+    min-height: 50%;
+}
+
+.grand-parent{
+    display: flex;
+   margin: 150px;
+  
+   
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    
+}
+.child1{
+    border: 5px;
+    border-radius: 15px;
+    padding: 4px;
+    background-color: rgb(165, 91, 233);
+    color: white;
+    flex: 1;
+}
+
+.child-details{
+    display: flex;
+    
+}
+
+img{
+    height: 30px;
+    border-radius: 50px;
+    margin-top: 20px;
+    
+    padding: 15px;
+}
+
+.about{
+    padding: 15px;
+    margin-right: 150px;
+       margin-top: 20px;
+    
+}
+.pattern{
+    align-items: center;
+    height: 90px;
+
+}
+
+.text{
+    text-align: left;
+    margin: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.paragraph{
+    margin: 15px;
+    font-size: 12px;
+   
+}
+
+.child2{
+    margin-left: 20px;
+    border: 5px;
+    border-radius: 15px;
+    padding: 4px;
+    background-color:rgb(75, 71, 71) ;
+    color: white;
+     flex: 1;
+}
+
+
+.about2{
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.child3{
+    margin-top: 20px;
+    background-color: rgb(248, 244, 244);
+    border: 15px;
+    border-radius: 15px;
+    padding: 4px;
+   
+    color: black;
+     flex: 1;
+}
+
+.text3{
+    text-align: left;
+    margin: 15px;
+    font-size: 2.9rem;
+    font-weight: bolder;
+}
+
+.paragraph3{
+    margin: 15px;
+    font-size: 28px;
+   
+}
+
+.child4{
+    border: 5px;
+    border-radius: 15px;
+    padding: 4px;
+    background-color: black;;
+    color: white;
+    margin: 20px;
+    /* height: 50%; */
+   
+}
+
+.last-child{
+    margin-top: 20px;
+    background-color: rgb(248, 244, 244);
+    border: 15px;
+    border-radius: 15px;
+    padding: 4px;
+   
+    color: black;
+    
+}
+
+

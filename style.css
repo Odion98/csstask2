@@ -1,0 +1,17 @@
+*{
+    margin:  0;
+
+}
+
+body{
+    line-height: 1.3;
+    box-sizing: border-box;
+
+}
+
+
+.c1{
+    display: flex;
+    
+
+}
